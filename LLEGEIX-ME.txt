@@ -1,0 +1,4 @@
+COM OBTENIR L'APK
+Opció A (sense instal·lar res): puja aquesta carpeta a un repositori de GitHub (new repo > "uploading an existing file", arrossega tot el contingut). A la pestanya Actions s'executa "Build APK"; en acabar, descarrega l'artefacte "Planificador-apk" (app-debug.apk) i instal·la'l al mòbil (cal permetre "orígens desconeguts").
+Opció B: obre la carpeta amb Android Studio i fes Build > Build APK(s).
+Les dades es desen al mòbil (localStorage). Els Excel/PDF es desen a Descàrregues. La lectura d'imatge del pla (Claude) NO funciona a l'APK; l'Excel sí.
